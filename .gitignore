@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# Virtual env
+venv/
+.env/
+
+#docs
+*.rst
+
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+
+# Docs build
+docs/_build/
