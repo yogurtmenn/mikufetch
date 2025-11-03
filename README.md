@@ -2,7 +2,7 @@
 
 Cute cross-platform system info fetcher with Hatsune Miku ASCII art.
 
-Shows OS, kernel, uptime, CPU, GPU, memory and more next to a terminal Miku.
+Shows OS, kernel, uptime, CPU, memory and more next to a terminal Miku.
 
 ---
 
@@ -45,10 +45,25 @@ mikufetch
 - `--no-color`: disable ANSI colors
 - `--json`: output JSON only
 
-4. run it:
-   ```bash
-   ./mikufetch.py
-   ```
+Examples:
+```bash
+mikufetch --no-art
+mikufetch --json
+```
+
+---
+
+## Linux optional utilities
+
+For best detection (Resolution and GPU), install these non-Python utilities:
+
+- xrandr (for resolution)
+
+Install commands by distro:
+
+- Debian/Ubuntu: `sudo apt update && sudo apt install -y x11-xserver-utils mesa-utils`
+- Arch: `sudo pacman -S --noconfirm xorg-xrandr mesa-demos`
+- Fedora: `sudo dnf install -y xorg-x11-server-utils mesa-demos`
 
 
 screen of fetch:
